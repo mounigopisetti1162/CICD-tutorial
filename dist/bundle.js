@@ -1,0 +1,1 @@
+(()=>{var e={252(e){"use strict";e.exports=require("express")}};const o={},t=function t(r){const s=o[r];if(void 0!==s)return s.exports;const n=o[r]={exports:{}};return e[r](n,n.exports,t),n.exports}(252)();t.get("/",(e,o)=>{o.send("Hello World!")}),t.listen(3e3,()=>{console.log("Example app listening on port 3000")})})();
