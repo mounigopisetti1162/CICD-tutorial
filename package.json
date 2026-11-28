@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-  "build": "webpack",
+ 
+"scripts": {
   "start": "node index.js",
-  "start:prod": "node dist/bundle.js"
+  "build": "webpack",
+  "start:prod": "node dist/bundle.js",
+  "test": "jest --runInBand"
 },
   "author": "",
   "license": "ISC",
@@ -14,6 +16,8 @@
     "express": "^5.3.0"
   },
   "devDependencies": {
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.1",
     "webpack-node-externals": "^3.0.0"
